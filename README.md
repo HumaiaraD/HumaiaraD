@@ -1,9 +1,8 @@
 ##  Hi, I’m Humaiara Diea.<br>
 ---  Full stack developer and artist, growing into data science and AI. I build with React, Node, and Python, and care how things look as much as how they work.
 --- Open to opportunities.
-**Email**: [d.humaiara@gmail.com](mailto:d.humaiara@gmail.com)   
-### My Website : https://www.humaiaradiea.com/
-### Pronounce: who-my-a-ra   di-ya <br>
+**Email**: [d.humaiara@gmail.com](mailto:d.humaiara@gmail.com)   My Website : https://www.humaiaradiea.com/
+#### Pronounce: who-my-a-ra   di-ya <br>
 
 ### Frontend
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white&style=for-the-badge)
